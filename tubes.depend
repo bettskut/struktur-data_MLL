@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1765530696 source:d:\kuliah\semester 3\struktur data\tubes\tubes.cpp
+	<iostream>
+	"tubes.h"
+
+1764871393 d:\kuliah\semester 3\struktur data\tubes\tubes.h
+	<string>
+
+1764871393 source:d:\kuliah\semester 3\struktur data\tubes\tubes.h
+	<string>
+
+1764872789 source:d:\kuliah\semester 3\struktur data\tubes\main.cpp
+	<iostream>
+	"tubes.h"
+
